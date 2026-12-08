@@ -112,5 +112,34 @@
     </div>
   </section>
   
+  <section id="booking" class="section">
+    <h2>Book a Service</h2>
+    <p>Fill out the form and tell us what your watch needs.</p>
 
+    <form class="form" action="mailto:elitewatchco@example.com" method="post" enctype="text/plain">
+      <label for="name">Name</label>
+      <input id="name" name="Name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="Email" type="email" required>
+
+      <label for="service">Service Needed</label>
+      <select id="service" name="Service">
+        <option>Watch repair</option>
+        <option>Cleaning and polishing</option>
+        <option>Battery replacement</option>
+        <option>Watch appraisal</option>
+        <option>Other</option>
+      </select>
+
+      <label for="date">Preferred Date</label>
+      <input id="date" name="Date" type="date" required>
+
+      <label for="details">Watch Details</label>
+      <textarea id="details" name="Details" rows="4" placeholder="Tell us about your watch"></textarea>
+
+      <button class="button" type="submit">Send Request</button>
+    </form>
+    <p class="note">This is a sample form. It opens your email app when submitted.</p>
+  </section>
 
