@@ -186,3 +186,30 @@ nav a:hover {
 .inspection-list li {
   padding: 4px 0;
 }
+
+.form {
+  max-width: 600px;
+  margin: 25px auto 0;
+  padding: 25px;
+  background: white;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.form label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form input, .form select, .form textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  font: 14px Arial, sans-serif;
+}
+
+.form textarea {
+  resize: vertical;
+}

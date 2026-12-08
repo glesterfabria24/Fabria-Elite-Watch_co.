@@ -142,4 +142,41 @@
     </form>
     <p class="note">This is a sample form. It opens your email app when submitted.</p>
   </section>
+  
 
+  <section id="trade-in" class="section trade-in">
+    <h2>Trade-In Your Watch</h2>
+    <p>Thinking of selling or trading your watch? Send us its details.</p>
+
+    <form class="form" action="mailto:elitewatchco@example.com" method="post" enctype="text/plain">
+      <label for="trade-name">Name</label>
+      <input id="trade-name" name="Name" type="text" required>
+
+      <label for="trade-email">Email</label>
+      <input id="trade-email" name="Email" type="email" required>
+
+      <label for="brand">Watch Brand</label>
+      <input id="brand" name="Brand" type="text" placeholder="Example: Rolex">
+
+      <label for="model">Model</label>
+      <input id="model" name="Model" type="text">
+
+      <label for="condition">Watch Condition</label>
+      <select id="condition" name="Condition">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Fair</option>
+        <option>Needs repair</option>
+        <option>Not sure</option>
+      </select>
+
+      <label for="photo">Watch Photos</label>
+      <input id="photo" name="Photos" type="file" accept="image/*" multiple>
+
+      <label for="trade-details">Other Details</label>
+      <textarea id="trade-details" name="Details" rows="4" placeholder="Add any other information here"></textarea>
+
+      <button class="button" type="submit">Request an Estimate</button>
+    </form>
+    <p class="note">The final value depends on checking the watch in person. Photo uploads need a proper website form service to work.</p>
+  </section>
