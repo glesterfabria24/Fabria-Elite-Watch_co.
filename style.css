@@ -223,3 +223,30 @@ footer {
   color: white;
   text-align: center;
 }
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .home h1 {
+    font-size: 38px;
+  }
+
+  .section h2 {
+    font-size: 29px;
+  }
+
+  .inspection-list ol {
+    columns: 1;
+  }
+}
